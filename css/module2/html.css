@@ -1,0 +1,98 @@
+h3{
+    background-color: antiquewhite !important;
+}
+*{
+    font-family: "courier new" ;
+}
+h3{
+    color: purple;
+}
+h1{
+    color: #b92b2b;
+}
+#login {
+    background-color: white;
+}
+#signup {
+    background-color: red;
+    color: white;
+}
+.upvote{
+    background-color: green;
+    color: aliceblue;
+}
+/* decendent delector */
+/* p a{
+    color: purple;
+    background-color: yellowgreen;
+    text-decoration: none;
+} */
+.post a{
+    color: purple;
+    background-color: yellowgreen;
+    text-decoration: none;
+}
+nav ul li{
+    color: aquamarine;
+}
+p+h3{
+    text-decoration: underline;
+}
+.upvote+button{
+    background-color: cornflowerblue;
+    color: darkblue;
+}
+div > input{
+    background-color: #b8d8d8;
+    color: rgb(170, 33, 33);
+}
+input[type="password"]{
+    color: green;
+
+}
+input[type="username"]{
+    color: #f60303;
+
+}
+input[type=""]{
+    background-color: ghostwhite;
+
+}
+button:hover{
+    background-color: white;
+    color: black;
+}
+/* specificity */
+h3:hover{
+    text-decoration: overline;
+}
+button:active{
+    background-color: pink;
+    color: black;
+}
+p:active{
+    font-weight: 800;
+    color: green;
+}
+input[type="radio"]:checked+label{
+    color: red;
+    font-weight: bold;
+}
+.post:nth-of-type(2){
+    background-color: rgb(242, 177, 78) ;
+}
+h1::first-letter{
+    color: black;
+}
+p::first-line{
+    color: rgb(54, 17, 168);
+}
+p::selection{
+    background-color: rgb(245, 245, 135);
+}
+h3{
+    background-color: #f60303;
+}
+h3{
+    background-color: #b8d8d8;
+}

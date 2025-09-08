@@ -1,0 +1,42 @@
+section{
+    margin-top: 100px;
+}
+div{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874 ;
+    border: 2px solid black;
+    margin: 10px auto;
+}
+/* har 2nd element will get the color given */
+div:nth-of-type(2n){
+ background-color: #f7db6a;
+}
+
+/* every 3rd element pe */
+div:nth-of-type(3n){
+  background-color: #ebb02d;
+} 
+/* transform */
+#one{
+    transform: rotate(45deg);
+}
+#two{
+    transform: rotate(90deg);
+    transform: scale(.5, 2);
+}
+#three{
+    transform: rotate(180deg);
+    transform: scaleX(1.5);
+    transform: translate(200px, 200px);
+}
+/* to add more transform to a id  */
+#four{
+    
+    transform: translateX(-100px) skew(30deg);
+}
+#five{
+    transform: skew(30deg);
+}
+/* remmember you can transforn class div id only one time  */

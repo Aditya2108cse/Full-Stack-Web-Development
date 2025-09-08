@@ -1,0 +1,19 @@
+div{
+    background-color: yellowgreen ;
+}
+    /* 
+form{
+    background-color: red;
+} */
+input{
+    background-color: yellowgreen;
+}
+button{
+    background-color:inherit;
+}
+button:hover{
+    background-color: red;
+}
+button:active{
+    background-color: aliceblue;
+}
